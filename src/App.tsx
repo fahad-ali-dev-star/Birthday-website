@@ -237,7 +237,7 @@ const AlbumPage = ({ onNext }: { onNext: () => void }) => {
       caption: 'the way you smile in every photo — i hope you know it lights up the room.',
     },
     {
-      image: '/album2.jpg',
+      image: '/album2.jpeg',
       caption: 'ordinary days with you have always been my favourite ones.',
     },
     {
